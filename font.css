@@ -1,0 +1,56 @@
+/* Paperlogy : FONT */
+
+@font-face {
+    font-family: 'Paperlogy';
+    font-weight: 100; /* Thin */
+    font-style: normal;
+    src: url('font/Paperlogy-Thin.woff') format('woff');
+}
+@font-face {
+    font-family: 'Paperlogy';
+    font-weight: 200; /* ExtraLight */
+    font-style: normal;
+    src: url('font/Paperlogy-ExtraLight.woff') format('woff');
+}
+@font-face {
+    font-family: 'Paperlogy';
+    font-weight: 300; /* Light */
+    font-style: normal;
+    src: url('font/Paperlogy-Light.woff') format('woff');
+}
+@font-face {
+    font-family: 'Paperlogy';
+    font-weight: 400; /* Regular */
+    font-style: normal;
+    src: url('font/Paperlogy-Regular.woff') format('woff');
+}
+@font-face {
+    font-family: 'Paperlogy';
+    font-weight: 500; /* Medium */
+    font-style: normal;
+    src: url('font/Paperlogy-Medium.woff') format('woff');
+}
+@font-face {
+    font-family: 'Paperlogy';
+    font-weight: 600; /* SemiBold */
+    font-style: normal;
+    src: url('font/Paperlogy-SemiBold.woff') format('woff');
+}
+@font-face {
+    font-family: 'Paperlogy';
+    font-weight: 700; /* Bold */
+    font-style: normal;
+    src: url('font/Paperlogy-Bold.woff') format('woff');
+}
+@font-face {
+    font-family: 'Paperlogy';
+    font-weight: 800; /* ExtraBold */
+    font-style: normal;
+    src: url('font/Paperlogy-ExtraBold.woff') format('woff');
+}
+@font-face {
+    font-family: 'Paperlogy';
+    font-weight: 900; /* Black */
+    font-style: normal;
+    src: url('font/Paperlogy-Black.woff') format('woff');
+}
